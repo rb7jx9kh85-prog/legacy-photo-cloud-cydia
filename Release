@@ -1,0 +1,18 @@
+Origin: Legacy Photo Cloud
+Label: Legacy Photo Cloud
+Suite: stable
+Version: 1
+Architectures: iphoneos-arm
+Description: Cloud Photos pour iOS 9
+MD5Sum:
+ e55a2bce2657302d826e0a981d2b6144 520 Packages
+ e448f3e1eaad1602bbc33ee9796feb67 414 Packages.bz2
+ d2cc903583166ea87b385765619e8c40 373 Packages.gz
+SHA1:
+ c91f7e4f9a9d51b08c807c58d6fb37761b5f9669 520 Packages
+ 57157efd414ebe22304c96aaaad6d50d4846e29c 414 Packages.bz2
+ 2a1fcefacc3f33ecc9d421ec67207b2dd87f09b7 373 Packages.gz
+SHA256:
+ d6f1c8abd4f20af8a99e027c41e2df2624624785cedd3931d6a4c35365cefdfe 520 Packages
+ f3689665990313637ed202d68ddecbae3697723aba809bed61ff4f2882f3be15 414 Packages.bz2
+ 8d3bdb8d73b7074d4edb80cc7a3d58d0702e7e615371bb2e84601047e113eb2c 373 Packages.gz

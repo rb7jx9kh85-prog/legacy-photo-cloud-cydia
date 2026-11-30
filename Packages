@@ -1,0 +1,15 @@
+Package: com.legacyphotocloud.app
+Name: Cloud Photos
+Version: 0.1.0
+Architecture: iphoneos-arm
+Section: Applications
+Priority: optional
+Maintainer: Cloud Photos
+Depends: firmware (>= 9.0), firmware (<< 10.0), uikittools
+Description: Archivage photo privé pour iPhone 4S et iOS 9.
+Filename: ./debs/com.legacyphotocloud.app_0.1.0_iphoneos-arm.deb
+Size: 24346
+MD5sum: 823cd1005691df2c6695d09055ee43da
+SHA1: 36abcb8c78293455d42278a5bdeb5ff03ef43a93
+SHA256: 7caae2bb1ffb27629a481d7b7ef7caa3645ccb2c09804724d91b557e78cdd3d0
+
